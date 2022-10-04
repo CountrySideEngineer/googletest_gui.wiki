@@ -35,7 +35,7 @@ If the test is passed, the cell will be "OK" otherwise "NG" in red background.
 <a href="https://github.com/CountrySideEngineer/googletest_gui/wiki/images/google_test_gui/google_test_gui_screen_short_006.png" onclick="return hs.expand(this)">
 <img src="https://github.com/CountrySideEngineer/googletest_gui/wiki/images/google_test_gui/google_test_gui_screen_short_006.png" width="30%"/></a><br>
 
-## Result of test execution
+# Result of test execution
 
 This applicatoin creates logs and report files as a result of test execution.
 They are generated in the **log** directory.
